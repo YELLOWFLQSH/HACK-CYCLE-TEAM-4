@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost & Found Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">Lost & Found Hub</h1>
+
+  <div class="tab-container">
+    <button id="foundTab" class="inactive-tab">Report Found</button>
+    <button id="lostTab" class="active-tab">Report Lost</button>
+  </div>
+
+  <form id="lostForm" class="form">
+    <input id="lostName" type="text" placeholder="Item Name" required>
+    <input id="lostPlace" type="text" placeholder="Place Lost" required>
+    <button type="button" onclick="getLocation('lostPlace')">Use Location</button>
+    <input id="lostDate" type="date" required>
+    <input id="lostImage" type="file" accept="image/*">
+    <input id="lostPhone" type="tel" placeholder="Phone Number" required>
+    <input id="lostEmail" type="email" placeholder="Email" required>
+    <input id="lostAddress" type="text" placeholder="Address" required>
+    <button type="submit" class="submit-lost">Submit Lost Item</button>
+  </form>
+
+  <form id="foundForm" class="form hidden">
+    <input id="foundName" type="text" placeholder="Item Name" required>
+    <input id="foundPlace" type="text" placeholder="Place Found" required>
+    <button type="button" onclick="getLocation('foundPlace')">Use Location</button>
+    <input id="foundDate" type="date" required>
+    <input id="foundImage" type="file" accept="image/*">
+    <input id="foundPhone" type="tel" placeholder="Phone Number" required>
+    <input id="foundEmail" type="email" placeholder="Email" required>
+    <input id="foundAddress" type="text" placeholder="Address" required>
+    <button type="submit" class="submit-found">Submit Found Item</button>
+  </form>
+
+  <input id="searchBox" type="text" placeholder="Search items...">
+  <div id="itemsList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
